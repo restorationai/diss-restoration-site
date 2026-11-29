@@ -32,9 +32,11 @@ If we are ever required to disclose information by law, for example, in response
 
 ## Text Messaging and Mobile Information
 
-If you give us your mobile number and agree to receive texts, DISS Restoration may text you about your service request or project: appointment scheduling and reminders, technician arrival times, job updates, follow-ups after the job, and a request to review our work. The information collected through text messaging (your mobile number, the messages you send us, and your text opt-in consent) is used only to communicate with you about your request or project, to send the messages you agreed to receive, and to honor opt-out requests. Message frequency varies. Msg & data rates may apply. Reply STOP at any time to stop receiving texts, or HELP for help, or call us at (724) 981-1441. Consent to receive texts is not a condition of any purchase. Full texting terms are in our [Terms of Service](/terms/).
+Direct Industrial Service & Supply LLC sends text messages to people who give us their mobile number on our website forms or who ask us to contact them. We text you about your request: appointment scheduling and reminders, technician arrival times, job updates, and service follow-up after the job, such as a request to review our work.
 
-**Mobile information is never shared or sold.** No mobile information will be shared with third parties or affiliates for marketing or promotional purposes. Text messaging originator opt-in data and consent are excluded from every category of sharing described in this policy and will not be shared with or sold to any third parties.
+By providing your mobile number and opting in (for example, by checking the text consent box on our contact or estimate form, or by asking us on a call to text you), you agree to receive text messages from Direct Industrial Service & Supply LLC. Consent to receive texts is not a condition of any purchase. Message frequency varies. Msg and data rates may apply. Reply STOP to opt out, HELP for help, or call us at (724) 981-1441. Full texting terms are in our [Terms of Service](/terms/).
+
+Mobile phone numbers and text message opt-in data are never shared with or sold to third parties or affiliates for marketing purposes. Text messaging originator opt-in data and consent will not be shared with any third parties. Direct Industrial Service & Supply LLC collects your mobile number and your text opt-in consent (including when and how you gave it) only to send the messages you agreed to receive and to honor opt-out requests.
 
 ## Data Retention
 

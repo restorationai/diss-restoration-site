@@ -1,7 +1,7 @@
 ---
 archetype: "contact"
 title: "Contact DISS Restoration | 24/7 Restoration in Farrell"
-h1: "Contact DISS Restoration"
+h1: "Contact DISS Restoration - 24/7 Emergency Flood, Water Damage, and Mold Remediation"
 meta_description: "Call (724) 981-1441 for 24/7 emergency restoration in Farrell and surrounding areas. Free estimates. Direct insurance billing."
 primary_keyword: "diss restoration contact"
 secondary_keywords: ["restoration company contact", "24/7 restoration phone", "emergency restoration near me"]

@@ -93,7 +93,7 @@ export const brand = {
   // GBP rating fields — synced from the live Google Business Profile by
   // scripts/sync_brand_reviews.py; never hand-edited (real ratings only).
   gbpRatingValue: "4.6",
-  gbpReviewCount: "100",
+  gbpReviewCount: "101",
   gbpReviews: [
     { author: "Denise", rating: 5, text: "Very professional and kept me fully informed of the entire process.", when: "November 2026" },
     { author: "Ladawn", rating: 5, text: "The guys were so friendly and on point!", when: "November 2026" },

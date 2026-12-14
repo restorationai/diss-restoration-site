@@ -30,9 +30,9 @@ A lot of New Castle's housing stock dates back to the city's steel and tin-plate
 
 We start by identifying the fabric or leather type, since a cotton-blend sofa, a microfiber sectional, and a leather recliner all need different chemistry and pressure. We run a colorfastness test on an inconspicuous spot before anything else touches the fabric. From there we use hot water extraction for most upholstered fabrics, pulling embedded soil and moisture out rather than pushing more water in, which matters in a humid climate where over-wetting can slow drying and invite odor to come back. Leather pieces get cleaned and conditioned rather than steamed, since heat and excess moisture can crack or dull leather finishes over time. We finish with targeted drying, sometimes with air movers, because in a valley climate like New Castle's, ambient humidity alone won't dry a cushion core fast enough to prevent that trapped, damp smell from returning.
 
-## Reaching New Castle from Youngstown
+## Reaching New Castle
 
-We run the Route 422 corridor regularly between our Youngstown base and Lawrence County, so scheduling a New Castle upholstery job doesn't mean waiting on a crew that's unfamiliar with the area. Because we keep 24/7 hours, we can work around a homeowner's schedule rather than forcing an appointment into a narrow weekday window, which helps when you're trying to get a sofa cleaned before hosting family or listing a property.
+We serve Lawrence County regularly from our Farrell, PA office, so scheduling a New Castle upholstery job doesn't mean waiting on a crew that's unfamiliar with the area. Because we keep 24/7 hours, we can work around a homeowner's schedule rather than forcing an appointment into a narrow weekday window, which helps when you're trying to get a sofa cleaned before hosting family or listing a property.
 
 ## Equipment & Methods We Use for Upholstery
 

@@ -30,7 +30,7 @@ Much of Lowellville was built or expanded during the industrial decades when the
 
 We start with a visual inspection and sampling of suspect material: ceiling texture, pipe insulation, floor tile and mastic, and any exterior siding or roofing shingles that match older asbestos-cement formulations. Samples go to an accredited lab, and we don't move forward with removal until we know exactly what we're dealing with and how friable it is. Once results come back, we set up containment with negative air pressure, seal HVAC returns, and use HEPA filtration throughout removal so fibers don't migrate into living space. Wet methods keep material from becoming airborne during cutting or tear-out, and all waste is double-bagged, labeled, and manifested for disposal at a permitted facility. For popcorn ceiling removal specifically, we scrape in small, controlled sections rather than stripping an entire room at once, which keeps containment tighter in the smaller, lower-ceiling rooms typical of Lowellville's older homes.
 
-## Reaching Lowellville from Youngstown
+## Reaching Lowellville
 
 We're based just up the river in Youngstown, and Lowellville sits close enough that scheduling a visit rarely means a long wait. Because our crews already cover the broader Mahoning Valley, we're familiar with the narrow streets and older driveways common near the village center, which matters when we're staging containment equipment and a negative air machine doesn't fit where a modern garage would. We work with property owners on timing that fits around tenants, work schedules, or an upcoming sale, and our hours let us be flexible rather than locking every job into a single weekday window.
 

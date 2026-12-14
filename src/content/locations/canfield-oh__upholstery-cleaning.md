@@ -30,7 +30,7 @@ A lot of the housing stock around Canfield and greater Mahoning County dates to 
 
 We start every job with a fabric and fiber check, because a poly-blend sectional and a genuine leather recliner need completely different chemistry and pressure. For fabric pieces, we pre-treat stains and ground-in soil, then use low-moisture steam extraction that lifts embedded dirt without oversaturating the padding underneath, which matters in Ohio's humid months when slow-drying cushions can start to smell musty within a day or two. Leather gets a pH-balanced cleaner and a conditioning pass so the hide doesn't dry out and crack once winter heat kicks back on. We test an inconspicuous spot first on every piece, check colorfastness, then work section by section so nothing sits wet longer than it needs to.
 
-## Reaching Canfield from Youngstown
+## Reaching Canfield
 
 We're based just up the road in Youngstown, so Canfield calls are a short run whether you're closer to the village center or out toward the county line. Because we're a 24/7 operation, scheduling isn't limited to a narrow weekday window, we can work around a family's routine or a property manager's turnover schedule without making anyone wait around all day for an arrival window.
 

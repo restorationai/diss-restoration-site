@@ -37,7 +37,7 @@ Storm damage response covers wind-damaged roofing, downed tree limbs through sid
 
 ## Coverage and how fast we can get there
 
-We run crews out of Youngstown, a short drive from Maplewood Park, and we answer 24/7 because water and fire damage don't wait for business hours. We bring extraction equipment, air movers, and dehumidifiers on the first trip so we're not making a homeowner wait on a second visit to start drying.
+We run crews out of our Farrell, PA office, and we answer 24/7 because water and fire damage don't wait for business hours. We bring extraction equipment, air movers, and dehumidifiers on the first trip so we're not making a homeowner wait on a second visit to start drying.
 
 ## Building stock, site conditions, and permits in Maplewood Park
 

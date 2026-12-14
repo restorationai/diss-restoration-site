@@ -42,9 +42,9 @@ The sequence matters as much as the effort. Starting with floors before cleaning
 
 For specialty cleaning requests, post-fire odor neutralization on a renovated space, deep cleaning after a hoarding situation, or sanitizing a commercial kitchen after a remodel, the process is scoped individually based on what the space has been through.
 
-## Reaching Canfield from Youngstown
+## Reaching Canfield
 
-DISS Restoration is based in Youngstown, and Canfield is a straightforward run south on US-224, putting crews within a reasonable drive of Canfield addresses without navigating through downtown congestion. Because post-construction cleaning is typically scheduled rather than emergency-driven, coordination is simple: call (724) 981-1441 to walk through the scope, and a crew time is set around your contractor's handoff schedule. For situations that do carry urgency, a specialty cleaning need discovered the morning of a property closing, for instance, DISS operates 24/7 and can mobilize outside standard business hours.
+DISS Restoration's office is in Farrell, PA, and crews serve Canfield addresses. Because post-construction cleaning is typically scheduled rather than emergency-driven, coordination is simple: call (724) 981-1441 to walk through the scope, and a crew time is set around your contractor's handoff schedule. For situations that do carry urgency, a specialty cleaning need discovered the morning of a property closing, for instance, DISS operates 24/7 and can mobilize outside standard business hours.
 
 ## Local Note: Canfield's Mid-Century Homes and Renovation Debris
 

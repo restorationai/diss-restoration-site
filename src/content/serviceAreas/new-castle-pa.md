@@ -35,7 +35,7 @@ Storm damage, board-up, and tarping round out what we handle after wind and ice 
 
 ## Coverage and how fast we can get there
 
-We run out of Youngstown, Ohio, roughly 20 miles from New Castle via US-422, which keeps us close enough to respond to calls across the city and the rest of Lawrence County without a long haul. We answer the phone 24/7, so whether a pipe lets go on a Tuesday afternoon or a storm takes a roof apart on a Sunday night, there's someone to talk to and get a crew moving.
+We run out of our Farrell, PA office and respond to calls across New Castle and the rest of Lawrence County. We answer the phone 24/7, so whether a pipe lets go on a Tuesday afternoon or a storm takes a roof apart on a Sunday night, there's someone to talk to and get a crew moving.
 
 ## Building stock, site conditions, and permits in New Castle
 

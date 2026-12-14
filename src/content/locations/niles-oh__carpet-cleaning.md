@@ -36,9 +36,9 @@ Stain removal is handled as a separate step, not folded into the extraction pass
 
 For commercial properties, rental units, small offices, retail spaces, we document pre-existing wear and damage before we begin, which protects both the property owner and the tenant when security deposits or lease renewals are involved.
 
-## Reaching Niles from Youngstown
+## Reaching Niles
 
-DISS Restoration operates out of Youngstown, and Niles is a straightforward run, typically via OH-422 West to Niles-Cortland Road, or through Warren on OH-82 depending on traffic. The drive is short enough that scheduling is flexible, and because we operate 24/7, we can work around commercial tenants' business hours or coordinate access with property managers at times that don't disrupt their operations.
+DISS Restoration operates out of our Farrell, PA office, and scheduling is flexible, and because we operate 24/7, we can work around commercial tenants' business hours or coordinate access with property managers at times that don't disrupt their operations.
 
 ## Local Note
 

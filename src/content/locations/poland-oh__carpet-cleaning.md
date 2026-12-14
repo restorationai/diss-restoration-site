@@ -30,9 +30,9 @@ A lot of housing in and around Poland Village dates back several decades, with c
 
 We start with a walk-through to identify traffic patterns, pet areas, and any pre-existing staining, since a lot of Poland homes have carpet that's outlasted at least one previous owner. From there it's a pre-treatment for embedded soil and salt residue, hot water extraction calibrated to the carpet fiber type, and targeted stain treatment for the usual culprits: coffee, pet accidents, and the rust-colored tracking that shows up near basement entries during wet months. We finish with a grooming pass and controlled air movement so carpet over older hardwood or original subfloor doesn't sit damp longer than necessary, which matters more here than in homes built on modern engineered flooring.
 
-## Reaching Poland from Youngstown
+## Reaching Poland
 
-Poland sits close enough to our Youngstown base that scheduling flexibility is rarely the issue, access and parking sometimes are. Several streets in Poland's historic village area have narrow setbacks and limited driveway space, so we plan truck placement and hose runs ahead of time rather than showing up and improvising. For commercial accounts along the busier corridors near US-224, we coordinate timing around business hours so cleaning doesn't interrupt foot traffic or deliveries.
+Scheduling flexibility is rarely the issue in Poland, access and parking sometimes are. Several streets in Poland's historic village area have narrow setbacks and limited driveway space, so we plan truck placement and hose runs ahead of time rather than showing up and improvising. For commercial accounts along the busier corridors near US-224, we coordinate timing around business hours so cleaning doesn't interrupt foot traffic or deliveries.
 
 ## Commercial Carpet Cleaning for Poland Businesses
 

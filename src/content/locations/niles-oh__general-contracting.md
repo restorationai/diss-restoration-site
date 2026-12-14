@@ -20,7 +20,7 @@ state: "OH"
 service_display: "Renovations, Remodels and General Contracting"
 rendered: true
 ---
-Niles carries a particular kind of renovation challenge that contractors from outside the Mahoning Valley don't always anticipate. The city's housing stock leans heavily on construction from the early-to-mid twentieth century, brick exteriors, plaster-and-lath interiors, and basement foundations that were engineered for a different era's drainage expectations. When a kitchen remodel or post-damage rebuild opens up those walls, what you find inside often rewrites the original scope. DISS Restoration operates out of Youngstown and works regularly throughout Trumbull County, so that kind of mid-project discovery doesn't slow us down.
+Niles carries a particular kind of renovation challenge that contractors from outside the Mahoning Valley don't always anticipate. The city's housing stock leans heavily on construction from the early-to-mid twentieth century, brick exteriors, plaster-and-lath interiors, and basement foundations that were engineered for a different era's drainage expectations. When a kitchen remodel or post-damage rebuild opens up those walls, what you find inside often rewrites the original scope. DISS Restoration operates out of our Farrell, PA office and works regularly throughout Trumbull County, so that kind of mid-project discovery doesn't slow us down.
 
 ## Why Niles Homes Require a Different Renovation Approach
 
@@ -36,9 +36,9 @@ For post-damage rebuilds, that assessment is especially important. An insurance-
 
 On the construction side, our crews handle framing, drywall, insulation, flooring, tile, cabinetry, and finish carpentry. We pull the permits, schedule inspections, and manage subcontractors for electrical and plumbing work. Trumbull County's permitting process has its own rhythm, and working in Niles regularly means we understand what documentation local inspectors expect and how to keep a project moving through that process without unnecessary delays.
 
-## Reaching Niles from Youngstown
+## Reaching Niles
 
-Our Youngstown headquarters puts us a short drive from Niles via OH-422 or US-422, a route we run routinely for both emergency calls and scheduled project work. Because our hours are 24/7, a call about a burst pipe or a fire-damaged kitchen doesn't have to wait until morning to get a crew moving. For renovation and remodel projects, we schedule site visits and project start dates in coordination with the homeowner, and we're straightforward about timelines rather than promising dates we can't keep.
+Our Farrell, PA office handles both emergency calls and scheduled project work in Niles. Because our hours are 24/7, a call about a burst pipe or a fire-damaged kitchen doesn't have to wait until morning to get a crew moving. For renovation and remodel projects, we schedule site visits and project start dates in coordination with the homeowner, and we're straightforward about timelines rather than promising dates we can't keep.
 
 ## Local Note: What Older Niles Plaster Walls Mean for Your Remodel
 

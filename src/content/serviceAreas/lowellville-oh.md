@@ -12,14 +12,14 @@ generated_at: "2026-10-04T16:35:22.978022+00:00"
 manual_override: false
 internal_links: ["/service-areas/", "/contact/", "/service-areas/lowellville-oh/water-damage-restoration/", "/service-areas/youngstown-oh/", "/service-areas/austintown-oh/", "/service-areas/boardman-oh/", "/service-areas/lowellville-oh/mold-remediation/"]
 breadcrumb: [{"name": "Home", "url": "/"}, {"name": "Service Areas", "url": "/service-areas/"}, {"name": "Lowellville"}]
-faq: [{"question": "How fast can DISS Restoration respond to a water emergency in Lowellville?", "answer": "We're based in Youngstown, about 20 minutes from Lowellville via US-224 or State Route 7, and we answer calls 24/7. We don't promise a specific arrival window because conditions vary, but we dispatch as soon as we have your location and loss details."}, {"question": "Do you work with insurance for Lowellville homeowners?", "answer": "Yes. We document the damage with photos and moisture readings, write a detailed scope of work, and communicate directly with most major carriers so you're not stuck managing the claim paperwork alone."}, {"question": "Why does Lowellville see so many basement water issues?", "answer": "Lowellville's position along the Mahoning River means some properties have a higher water table, and older block or stone foundations in the village's early-to-mid-1900s housing stock are more prone to seepage under sustained rain or spring thaw. We dry affected materials per the IICRC S500 standard rather than assuming a basement is dry once the surface looks it."}, {"question": "Can you coordinate with a property manager overseeing multiple Lowellville units?", "answer": "Yes. We're used to working directly with property managers on scheduling access, documenting damage for ownership or insurance review, and keeping tenants informed during drying or repair work, particularly in older multi-unit buildings common in the village."}]
+faq: [{"question": "How fast can DISS Restoration respond to a water emergency in Lowellville?", "answer": "We're based at our Farrell, PA office, and we answer calls 24/7. We don't promise a specific arrival window because conditions vary, but we dispatch as soon as we have your location and loss details."}, {"question": "Do you work with insurance for Lowellville homeowners?", "answer": "Yes. We document the damage with photos and moisture readings, write a detailed scope of work, and communicate directly with most major carriers so you're not stuck managing the claim paperwork alone."}, {"question": "Why does Lowellville see so many basement water issues?", "answer": "Lowellville's position along the Mahoning River means some properties have a higher water table, and older block or stone foundations in the village's early-to-mid-1900s housing stock are more prone to seepage under sustained rain or spring thaw. We dry affected materials per the IICRC S500 standard rather than assuming a basement is dry once the surface looks it."}, {"question": "Can you coordinate with a property manager overseeing multiple Lowellville units?", "answer": "Yes. We're used to working directly with property managers on scheduling access, documenting damage for ownership or insurance review, and keeping tenants informed during drying or repair work, particularly in older multi-unit buildings common in the village."}]
 area_slug: "lowellville-oh"
 city: "Lowellville"
 state: "OH"
 primary: false
 rendered: true
 ---
-DISS Restoration handles water damage, fire and smoke cleanup, storm damage, and mold remediation for homeowners and property managers in Lowellville, Ohio. Our crews work directly with insurance carriers to document losses and get repairs moving, whether that's a flooded basement after heavy rain or smoke damage from a kitchen fire. We're based in Youngstown, a short drive from Lowellville, and we answer calls 24/7.
+DISS Restoration handles water damage, fire and smoke cleanup, storm damage, and mold remediation for homeowners and property managers in Lowellville, Ohio. Our crews work directly with insurance carriers to document losses and get repairs moving, whether that's a flooded basement after heavy rain or smoke damage from a kitchen fire. We're based in Farrell, PA, and we answer calls 24/7.
 
 ## Restoration emergencies common in Lowellville
 
@@ -37,7 +37,7 @@ Mold remediation becomes necessary when moisture sits unaddressed, which happens
 
 ## Coverage and how fast we can get there
 
-Lowellville is roughly a 20-minute drive from our Youngstown base, typically via US-224 or State Route 7 along the Mahoning River corridor. That proximity means we're not routing a crew across the metro to reach you. We answer calls around the clock and dispatch promptly once we have the details of your loss, whether it's a residential basement in the village or a commercial property along the river.
+We answer calls around the clock and dispatch promptly once we have the details of your loss, whether it's a residential basement in the village or a commercial property along the river.
 
 ## Building stock, site conditions, and permits in Lowellville
 

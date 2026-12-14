@@ -44,9 +44,9 @@ From there, the process runs in sequence:
 
 As an IICRC Certified Firm, our technicians follow established drying and extraction standards, the same framework used in water damage restoration, which means we're not guessing at dwell times or water temperatures.
 
-## Reaching Canfield from Youngstown
+## Reaching Canfield
 
-DISS Restoration is based in Youngstown, and Canfield is a straightforward run south on US-62, a route our crews travel regularly for both restoration and cleaning work throughout Mahoning County. We're available around the clock, so scheduling isn't limited to a narrow weekday window. Whether you're coordinating around a commercial tenant's hours or need a residential appointment that works with your schedule, call (724) 981-1441 and we'll find a time that fits.
+DISS Restoration's office is in Farrell, PA, and our crews travel regularly to Canfield for both restoration and cleaning work throughout Mahoning County. We're available around the clock, so scheduling isn't limited to a narrow weekday window. Whether you're coordinating around a commercial tenant's hours or need a residential appointment that works with your schedule, call (724) 981-1441 and we'll find a time that fits.
 
 ## Local Note
 

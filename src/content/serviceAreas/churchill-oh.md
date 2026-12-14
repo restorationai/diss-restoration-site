@@ -41,7 +41,7 @@ Churchill sits in the Mahoning Valley, where winters bring hard freezes, ice sto
 
 ## Coverage and how fast we can get there
 
-Churchill is a short run from our Youngstown base, generally along Route 422 or through the connecting local roads depending on which part of the village or the surrounding township needs us. Because we're local to the Mahoning Valley rather than dispatching from across the state, we're not losing hours to a long haul before work can start. We answer calls 24/7, and dispatch begins the moment you call, whether the loss is a residential basement or a small commercial space.
+We serve Churchill, whichever part of the village or the surrounding township needs us. We answer calls 24/7, and dispatch begins the moment you call, whether the loss is a residential basement or a small commercial space.
 
 ## Building stock, site conditions, and permits in Churchill
 

@@ -36,9 +36,9 @@ Once we've mapped the system, we attach a high-powered negative-air machine to t
 
 Dryer vent cleaning follows the same inspection-first approach. In Niles's older housing stock, dryer vents are frequently routed through long horizontal runs with multiple elbows, exactly the configuration where lint compacts into blockages that restrict airflow and create a fire hazard. We clear and inspect the full run, not just the accessible section near the appliance.
 
-## Reaching Niles from Youngstown
+## Reaching Niles
 
-DISS Restoration operates out of Youngstown, which puts Niles well within the team's regular service area. The drive up Route 422 or along Youngstown-Warren Road keeps travel time short under normal conditions, and because the team is available around the clock, scheduling isn't limited to business hours. Call (724) 981-1441 and a technician can confirm availability and give you an honest arrival estimate based on current conditions.
+DISS Restoration operates out of its Farrell, PA office, and Niles is within the team's regular service area. Because the team is available around the clock, scheduling isn't limited to business hours. Call (724) 981-1441 and a technician can confirm availability and give you an honest arrival estimate based on current conditions.
 
 ## Local Note
 

@@ -30,9 +30,9 @@ Churchill sits in a part of Mahoning County where many homes were built mid-cent
 
 We start with a walk-through to identify traffic patterns, stain type, and fiber content, since wool, nylon, and olefin blends all respond differently to heat and agitation. Heavily soiled entry areas get a pre-treatment to break down salt residue and ground-in grit before extraction. From there, we use hot water extraction calibrated to the fiber and padding underneath, following IICRC S100 cleaning guidelines so the carpet is rinsed clean rather than just surface-treated. For stains, whether it's a wine spill in a dining room or pet staining near a basement entry, we identify the stain chemistry first so we're not just masking it with a generic spotter. Drying time typically runs faster in homes with good basement ventilation and slower in tightly sealed additions, so we set fans and dehumidification based on what we see on-site rather than a fixed schedule.
 
-## Reaching Churchill from Youngstown
+## Reaching Churchill
 
-Churchill is a short drive from our Youngstown base, which keeps scheduling flexible for both residential carpet jobs and commercial accounts that need cleaning done around business hours or between tenant turnovers. We work with property managers who need carpeted common areas or office suites cleaned on a recurring basis, as well as homeowners who just want a one-time deep clean before hosting family or listing a house for sale. Because we're IICRC Certified as a firm, the same crew standards apply whether it's a single living room or a multi-unit commercial space.
+We serve Churchill from our Farrell, PA office, which keeps scheduling flexible for both residential carpet jobs and commercial accounts that need cleaning done around business hours or between tenant turnovers. We work with property managers who need carpeted common areas or office suites cleaned on a recurring basis, as well as homeowners who just want a one-time deep clean before hosting family or listing a house for sale. Because we're IICRC Certified as a firm, the same crew standards apply whether it's a single living room or a multi-unit commercial space.
 
 ## Equipment & Methods We Use for Carpet
 

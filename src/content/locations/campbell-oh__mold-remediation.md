@@ -34,9 +34,9 @@ Every remediation starts with a thorough inspection, not a visual scan. Moisture
 
 Affected porous materials, drywall, insulation, and in older Campbell homes, plaster sections that have lost their bond, are removed and bagged for disposal. Structural framing and masonry surfaces are treated with EPA-registered antimicrobial agents. The area is then dried to IICRC S520 standard before any rebuild begins. DISS Restoration is EPA Lead-Safe Certified, which matters in Campbell's pre-1978 housing stock where disturbing walls during mold work can expose lead paint.
 
-## Reaching Campbell from Youngstown
+## Reaching Campbell
 
-DISS Restoration is based in Youngstown, and Campbell is a direct neighbor, accessible in minutes via South Avenue or Mahoning Avenue. Because the two cities share a border, a 24/7 call to (724) 981-1441 puts a crew en route without the extended drive times that affect more distant suburbs. That proximity matters when mold is discovered on a Friday night or after a weekend storm.
+DISS Restoration operates from its Farrell, PA office and serves Campbell. A 24/7 call to (724) 981-1441 puts a crew en route. That matters when mold is discovered on a Friday night or after a weekend storm.
 
 ## Campbell Insurance Coordination
 

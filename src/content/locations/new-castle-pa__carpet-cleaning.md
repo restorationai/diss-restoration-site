@@ -30,7 +30,7 @@ Many homes in and around New Castle were built during the city's early 20th cent
 
 We start with a walk-through to identify traffic patterns, pet or pad odor, and any salt or mineral staining near entry points, which is common through the winter months here. Pre-treatment targets protein and mineral-based stains before hot water extraction, which we calibrate to a slower dry time in homes with older subfloor systems so we are not pulling heat and humidity back into the pad. Extraction follows IICRC S100 carpet cleaning standards, and we finish with controlled air movement to push dry time down in rooms where ambient humidity runs higher, which in New Castle is most rooms during late fall through early spring. For commercial spaces, including storefronts and office carpet downtown, we schedule around business hours so foot traffic and dry time don't collide.
 
-## Reaching New Castle From Youngstown
+## Reaching New Castle
 
 Our crews run Route 422 and the connecting state routes between Youngstown and New Castle regularly, which keeps us familiar with the older residential blocks near the city center as well as the newer development on the outskirts. Because we're answering calls around the clock, scheduling a carpet cleaning visit, whether it's a single room or a full-property job, isn't limited to a narrow weekday window the way it would be with a smaller local-only outfit.
 

@@ -30,7 +30,7 @@ A good share of Campbell's homes were built for steel workers between the 1920s 
 
 We start with a camera inspection of the supply and return runs so we know whether we're dealing with ordinary household dust, dryer lint migration, or something heavier like rodent activity in a crawlspace system, which isn't uncommon in Campbell's older housing stock with vented crawlspaces. From there we use negative-air vacuum equipment connected at the main trunk line, paired with rotary brush agitation at each register, to pull debris out rather than just push it around. Dryer vent cleaning gets handled as its own line item, since a clogged dryer vent in an older Campbell home with a long exterior run is a real fire risk, not just an efficiency issue. If a system shows signs of microbial growth, we flag it separately rather than treating it as a standard dust-and-debris job, since sanitization needs a different approach than a straightforward cleaning.
 
-## Reaching Campbell from Youngstown
+## Reaching Campbell
 
 Campbell sits just south of Youngstown, close enough that scheduling a duct cleaning crew doesn't involve the kind of drive time that turns into an all-day appointment window. We route most Campbell jobs along Route 616 or through the Struthers connector depending on the specific address, which keeps us flexible for morning or afternoon appointments. Because we're a 24/7 operation, we can also work around off-hours scheduling for property managers juggling multiple units or homeowners who only have evenings free.
 

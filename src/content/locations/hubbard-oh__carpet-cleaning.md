@@ -38,9 +38,9 @@ From there, the process moves through pre-treatment of high-traffic lanes and st
 
 For commercial spaces, offices, retail storefronts, rental properties, we can work in sections to keep part of the floor accessible during the job. We also offer carpet sanitization treatments for spaces where allergens or biological residue are a concern, applied after extraction and before the final dry pass.
 
-## Reaching Hubbard from Youngstown
+## Reaching Hubbard
 
-DISS Restoration is based in Youngstown, and Hubbard is a straightforward run east on Route 62. Because we operate around the clock, scheduling isn't limited to business hours, if a pipe bursts overnight and soaks a carpeted room, or a pet emergency happens on a weekend, you can reach us at (724) 981-1441 any time. For routine deep cleaning appointments, we coordinate a window that works around your schedule and give you a realistic arrival estimate based on current crew positioning.
+DISS Restoration is based at our Farrell, PA office, and serves Hubbard. Because we operate around the clock, scheduling isn't limited to business hours, if a pipe bursts overnight and soaks a carpeted room, or a pet emergency happens on a weekend, you can reach us at (724) 981-1441 any time. For routine deep cleaning appointments, we coordinate a window that works around your schedule and give you a realistic arrival estimate based on current crew positioning.
 
 ## Local Note
 

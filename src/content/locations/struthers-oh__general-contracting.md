@@ -38,9 +38,9 @@ From there, we coordinate permits through the appropriate Mahoning County and mu
 
 For post-damage rebuilds, homes that have come through a water loss, fire, or mold remediation, we coordinate directly with the restoration side of the project. Because DISS Restoration handles both mitigation and reconstruction, there's no handoff gap where documentation gets lost or scope gets disputed between two separate contractors.
 
-## Reaching Struthers from Youngstown
+## Reaching Struthers
 
-Our team is based in Youngstown, and Struthers is a short drive south, close enough that we can be on-site quickly for initial consultations or to address questions that come up mid-project. We're available around the clock, so if a project reveals an urgent issue, a compromised structural member, an unexpected pipe, a hidden mold pocket, you're not waiting until the next business day for a decision.
+Our team is based at our Farrell, PA office, and we can be on-site for initial consultations or to address questions that come up mid-project. We're available around the clock, so if a project reveals an urgent issue, a compromised structural member, an unexpected pipe, a hidden mold pocket, you're not waiting until the next business day for a decision.
 
 For ongoing remodel projects, we schedule work in phases that minimize disruption to the household. We know the routes, we know the neighborhood patterns, and we're not treating Struthers as a distant service area.
 

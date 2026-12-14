@@ -30,7 +30,7 @@ Campbell grew as a mill worker's town, and the housing that went up to support t
 
 We start with inspection and sampling, not demolition. A technician collects small material samples from suspect areas, ceiling texture, tile and mastic, pipe lagging, and sends them to an accredited lab for analysis. If results come back positive, we isolate the work area with poly sheeting and negative air pressure, set up a decontamination chamber, and remove material using wet methods to keep fibers from becoming airborne. Debris goes into sealed, labeled containers for transport to a licensed disposal facility. For older Campbell homes with layered renovations, we frequently find more than one asbestos-containing material in the same project, which is part of why full testing matters more than spot-checking the obvious ceiling or tile.
 
-## Reaching Campbell from Youngstown
+## Reaching Campbell
 
 Our crews are based a short drive from Campbell, and because asbestos work is scheduled rather than an emergency response, we build in time to coordinate inspection, lab turnaround, and abatement scheduling so a homeowner isn't left guessing. We answer calls 24/7, so getting your inspection on the calendar doesn't have to wait for business hours, even though the actual abatement work itself is planned, not rushed.
 

@@ -40,9 +40,9 @@ The third phase is the final clean: floors, glass, fixtures, and any specialty s
 
 Specialty cleaning, pressure washing of exterior concrete, post-fire odor treatment, deep cleaning of HVAC systems after renovation, or cleaning following a hoarding situation, follows its own protocol depending on the scope.
 
-## Reaching Warren from Youngstown
+## Reaching Warren
 
-DISS Restoration is based in Youngstown, and Warren is a straightforward run up US-422, typically under 20 minutes from our location depending on where in the city the job is. For projects on the west side of Warren or out toward Howland Township, we route via SR-82 or SR-5 depending on traffic. Because we operate 24/7, scheduling a post-construction clean around contractor timelines and building access windows isn't a problem, we work around the project, not the other way around.
+DISS Restoration is based at our Farrell, PA office. Because we operate 24/7, scheduling a post-construction clean around contractor timelines and building access windows isn't a problem, we work around the project, not the other way around.
 
 ## Local Note
 

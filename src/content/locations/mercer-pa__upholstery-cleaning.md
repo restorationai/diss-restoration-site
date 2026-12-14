@@ -43,7 +43,7 @@ Different jobs call for different tools. Hot water extraction handles most fabri
 
 ## Reaching Mercer
 
-We're based out of Youngstown, Ohio, and Mercer sits a short, straightforward drive east, mostly along the interstate corridor that connects the two areas. Because we're a 24/7 operation, scheduling isn't limited to business hours if you need us to work around a family gathering, a move-out deadline, or a tenant turnover. We coordinate arrival windows directly with the homeowner or property manager rather than boxing appointments into a rigid slot.
+We're based out of our Farrell, PA office. Because we're a 24/7 operation, scheduling isn't limited to business hours if you need us to work around a family gathering, a move-out deadline, or a tenant turnover. We coordinate arrival windows directly with the homeowner or property manager rather than boxing appointments into a rigid slot.
 
 ## Local note
 

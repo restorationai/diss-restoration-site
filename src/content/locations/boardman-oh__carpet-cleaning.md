@@ -40,9 +40,9 @@ Every job starts with a walkthrough to identify fiber type, soiling pattern, and
 
 For jobs where pet odor or biological contamination is involved, carpet sanitization is applied after extraction, not before, so the agent reaches clean fibers rather than soiled ones.
 
-## Reaching Boardman from Youngstown
+## Reaching Boardman
 
-DISS Restoration operates out of Youngstown, and Boardman is a straightforward run south on US-224 or Glenwood Avenue depending on the specific address. Because DISS is available around the clock, a call about a water-damaged carpet or an urgent commercial cleaning need isn't limited to business hours, the team can schedule and dispatch at any hour. For addresses in the southern reaches of Boardman closer to the Canfield line, the routing typically comes in via US-224 West, keeping travel time predictable regardless of time of day.
+DISS Restoration operates out of our Farrell, PA office. Because DISS is available around the clock, a call about a water-damaged carpet or an urgent commercial cleaning need isn't limited to business hours, the team can schedule and dispatch at any hour.
 
 ## Equipment & Methods We Use for Carpet
 

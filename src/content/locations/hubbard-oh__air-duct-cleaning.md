@@ -36,9 +36,9 @@ The core cleaning uses a truck-mounted or high-powered portable negative-air mac
 
 Dryer vent cleaning is frequently added on during the same visit. In homes where the dryer is on an interior wall with a long horizontal vent run, a layout common in Hubbard's ranch-style homes, lint accumulates at bends and can become a fire hazard over time. Clearing the vent while the truck is already on-site is straightforward and worth doing on any home that hasn't had it done recently.
 
-## Reaching Hubbard from Youngstown
+## Reaching Hubbard
 
-DISS Restoration is based in Youngstown, and Hubbard is a direct run east, a short, familiar drive that puts a crew at your door without the delays that come with contractors dispatched from farther away. Because we operate 24/7, scheduling works around your availability, not just business hours. Whether you're coordinating around a work schedule or responding to an air quality concern that came up during a home inspection, we can get on the calendar quickly.
+DISS Restoration is based at our Farrell, PA office and puts a crew at your door in Hubbard. Because we operate 24/7, scheduling works around your availability, not just business hours. Whether you're coordinating around a work schedule or responding to an air quality concern that came up during a home inspection, we can get on the calendar quickly.
 
 ## Local Note
 

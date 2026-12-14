@@ -30,9 +30,9 @@ Warren sits in the Mahoning Valley, where humid summers and damp winters put a l
 
 We start every job with a fabric and fill assessment, because a lot of the furniture we see in Trumbull County homes is older, sometimes inherited, and the cushion fill or frame construction isn't always what a newer piece would have. Natural fibers like wool and cotton blends react differently to steam than synthetic microfiber, and leather needs a completely different approach than either. Once we know what we're working with, we pre-test cleaning solutions on a hidden area, then move into low-moisture steam extraction for most fabric pieces, which lifts embedded soil and odor-causing residue without oversaturating the padding underneath. That last part matters more here than in drier climates: a piece that stays damp too long in a humid Warren living room is an invitation for mildew to set up inside the cushion before the surface even looks wet. Leather gets conditioned and cleaned with pH-balanced products that won't crack or dry out the hide, which is a common problem in older leather furniture that's spent years near a radiator or baseboard heater.
 
-## Reaching Warren from Youngstown
+## Reaching Warren
 
-Warren sits close enough to our Youngstown base that scheduling upholstery work here is straightforward, whether it's a single sofa or a full living and family room set tied to a larger water or smoke job. We typically route in along the same corridors used for our restoration calls into Trumbull County, which keeps upholstery appointments easy to bundle with other work if you're dealing with a larger property issue at the same time.
+Scheduling upholstery work in Warren is straightforward, whether it's a single sofa or a full living and family room set tied to a larger water or smoke job. We typically schedule upholstery appointments alongside our restoration calls into Trumbull County, which keeps them easy to bundle with other work if you're dealing with a larger property issue at the same time.
 
 ## Local note
 

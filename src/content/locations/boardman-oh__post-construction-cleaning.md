@@ -38,9 +38,9 @@ The final phase is the polish pass: streak-free glass, cleaned light fixtures, s
 
 For specialty cleaning requests, post-fire odor neutralization in a renovated space, construction-adjacent mold remediation, or lead-safe cleaning protocols in pre-1978 homes, the team holds EPA Lead-Safe certification and IICRC credentials in mold and fire/smoke, so the work doesn't have to be handed off to a second contractor.
 
-## Reaching Boardman from Youngstown
+## Reaching Boardman
 
-DISS Restoration is based in Youngstown, and Boardman is a direct run south, typically via Market Street or Southern Boulevard depending on where the job is located. Because the team is available around the clock, scheduling a post-construction final clean or an emergency specialty cleaning call in Boardman doesn't require waiting for a next-day opening. Contractors wrapping up a project on a Friday evening or a property manager dealing with an unexpected cleanup situation over the weekend can reach the team at (724) 981-1441.
+DISS Restoration is based in Farrell, PA. Because the team is available around the clock, scheduling a post-construction final clean or an emergency specialty cleaning call in Boardman doesn't require waiting for a next-day opening. Contractors wrapping up a project on a Friday evening or a property manager dealing with an unexpected cleanup situation over the weekend can reach the team at (724) 981-1441.
 
 ## Local Note: Ductwork and the Postwar Ranch
 

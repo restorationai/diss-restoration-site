@@ -34,9 +34,9 @@ Every job starts with a fiber and soiling assessment, not every carpet responds 
 
 For stain removal specifically, we work from the outside edge of the stain inward to prevent spreading, and we match the spotting agent to the stain type, protein-based stains from food or pet accidents respond differently than tannin stains from coffee or mud. Drying time in Warren's climate matters: in warmer months with low humidity, carpet dried with proper airflow can be ready for foot traffic in a few hours. In the damp shoulder seasons, late October, early April, we factor in additional drying time and can deploy air movers to keep the process on schedule.
 
-## Reaching Warren from Youngstown
+## Reaching Warren
 
-DISS Restoration operates out of Youngstown, and Warren is a straightforward run up US-422, a route the crew knows well regardless of the time of day or season. Because we're available around the clock, scheduling isn't limited to business hours; if a pipe bursts overnight and soaks your carpet, or a weekend event leaves a commercial space needing emergency cleaning before Monday morning, a call to (724) 981-1441 gets the process started. The drive along 422 into Warren's west side is consistent enough that we can give you a realistic arrival window when you call.
+DISS Restoration operates out of our Farrell, PA office. Because we're available around the clock, scheduling isn't limited to business hours; if a pipe bursts overnight and soaks your carpet, or a weekend event leaves a commercial space needing emergency cleaning before Monday morning, a call to (724) 981-1441 gets the process started.
 
 ## Equipment and Methods We Use for Carpet
 

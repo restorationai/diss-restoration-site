@@ -36,9 +36,9 @@ Once we know what we're dealing with, we set the system to negative pressure usi
 
 When duct surfaces show signs of microbial growth, we apply an EPA-registered sanitizing agent rated for HVAC use, not a consumer-grade spray, but a product applied at the correct dwell time and concentration. Dryer vent cleaning follows the same visit if requested, which matters in Girard's older homes where dryer vents often run long horizontal paths through interior walls before exiting.
 
-## Reaching Girard from Youngstown
+## Reaching Girard
 
-DISS Restoration is based in Youngstown, and Girard is a short drive east, typically along US-422 or via Youngstown-Warren Regional Airport Road depending on the neighborhood. Because we operate 24/7, scheduling isn't limited to business hours; if you discover a problem on a weekend morning or notice a burning smell from your vents late at night, a call to (724) 981-1441 reaches a live dispatcher, not a voicemail.
+DISS Restoration is based at our Farrell, PA office. Because we operate 24/7, scheduling isn't limited to business hours; if you discover a problem on a weekend morning or notice a burning smell from your vents late at night, a call to (724) 981-1441 reaches a live dispatcher, not a voicemail.
 
 For properties closer to the Warren border or on the north end of Girard, we route through Liberty Township to avoid congestion near the interchange, a small detail that keeps arrival times consistent regardless of time of day.
 

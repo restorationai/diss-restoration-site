@@ -19,7 +19,7 @@ state: "OH"
 primary: false
 rendered: true
 ---
-DISS Restoration handles water damage, fire and smoke recovery, storm damage, mold remediation, and biohazard cleanup for homeowners and property managers throughout Campbell, Ohio. Our crews work from a Youngstown base just minutes away, which means we're already familiar with the older housing stock, the flood patterns along the Mahoning River valley, and the kind of plumbing failures that show up in a steel-era town like this one. When a pipe bursts or a basement floods, you're not explaining your house to someone who's never seen a house like it.
+DISS Restoration handles water damage, fire and smoke recovery, storm damage, mold remediation, and biohazard cleanup for homeowners and property managers throughout Campbell, Ohio. Our crews work from our Farrell, PA office, and we're already familiar with the older housing stock, the flood patterns along the Mahoning River valley, and the kind of plumbing failures that show up in a steel-era town like this one. When a pipe bursts or a basement floods, you're not explaining your house to someone who's never seen a house like it.
 
 ## Restoration emergencies common in Campbell
 
@@ -39,7 +39,7 @@ Biohazard and trauma cleanup is handled with the same documentation and care as 
 
 ## Coverage and how fast we can get there
 
-Campbell is a short drive from our Youngstown base, generally reached via I-680 and the local arterial roads that connect the two cities along the Mahoning River corridor. Because we operate 24/7, a call placed overnight gets the same response as one placed at noon, and dispatch typically routes a crew out as soon as the call comes in rather than waiting for the next business day.
+Because we operate 24/7, a call placed overnight gets the same response as one placed at noon, and dispatch typically routes a crew out as soon as the call comes in rather than waiting for the next business day.
 
 ## Building stock, site conditions, and permits in Campbell
 

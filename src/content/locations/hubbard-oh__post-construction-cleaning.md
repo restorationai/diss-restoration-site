@@ -53,8 +53,8 @@ DISS Restoration's IICRC-certified team carries equipment for odor neutralizatio
 
 Hubbard homes built in the postwar decades often have original ductwork that hasn't been cleaned in decades. When a renovation opens up walls or ceilings near those ducts, construction debris, insulation fibers, drywall dust, and occasionally disturbed pest material, gets pulled into the system the first time the furnace kicks on. We flag this during walk-throughs and recommend a duct inspection before the HVAC is run post-construction. It's a small step that prevents a freshly cleaned home from being re-coated in fine particulate the first cold night of the season.
 
-## Reaching Hubbard from Youngstown
+## Reaching Hubbard
 
-DISS Restoration is based in Youngstown, and Hubbard is a straightforward run, typically via US-62 or Youngstown-Hubbard Road depending on the address. Because we operate 24/7, scheduling a post-construction clean around your contractor's handoff timeline is workable regardless of when the project wraps. Call (724) 981-1441 to coordinate timing with your project schedule.
+DISS Restoration is based in Farrell, PA, and serves Hubbard. Because we operate 24/7, scheduling a post-construction clean around your contractor's handoff timeline is workable regardless of when the project wraps. Call (724) 981-1441 to coordinate timing with your project schedule.
 
 When you're ready for a space that's genuinely clean, not just swept, after your Hubbard renovation or construction project, DISS Restoration is the call. We handle the debris, the dust, the residue, and the air quality so you can hand over the keys or move back in with confidence.

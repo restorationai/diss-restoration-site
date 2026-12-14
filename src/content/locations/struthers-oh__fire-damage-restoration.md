@@ -39,9 +39,9 @@ Once the structure is cleared, the team begins controlled demolition of char and
 
 Documentation runs throughout the entire process: photos, moisture readings, air quality measurements, and a written scope that your insurance adjuster can work from directly.
 
-## Reaching Struthers from Youngstown
+## Reaching Struthers
 
-DISS Restoration is based in Youngstown, and Struthers is a direct neighbor, the two cities share a border along the south side of Youngstown. Because we operate 24/7, a call at any hour gets a live response, and the short drive means crews can be mobilizing equipment and heading toward Struthers while you're still on the phone with us. There's no relay to a regional dispatch center and no waiting for a franchise territory to open. The team that answers is the team that shows up.
+DISS Restoration's office is in Farrell, PA. Because we operate 24/7, a call at any hour gets a live response, and crews can be mobilizing equipment and heading toward Struthers while you're still on the phone with us. There's no relay to a regional dispatch center and no waiting for a franchise territory to open. The team that answers is the team that shows up.
 
 ## Struthers Insurance Coordination
 

@@ -30,9 +30,9 @@ West Middlesex sits in the Shenango Valley, close enough to the river and to the
 
 We start by identifying the fiber and construction, cotton blends, synthetic microfiber, and leather all respond differently to heat, moisture, and cleaning agents, and treating them the same way risks shrinkage, watermarking, or cracking. Fabric upholstery gets a pre-treatment for protein or oil-based stains, followed by low-moisture or hot water extraction depending on the material, pulling soil and odor-causing residue out of the padding layer rather than just the surface fibers. Leather pieces are cleaned and conditioned separately to avoid stripping the finish coat that keeps hides from drying out and cracking, a real risk in a house that runs a wood stove all winter. Drying is accelerated with air movers so cushions and frames aren't sitting damp long enough to pick up the same mildew smell we were hired to remove in the first place.
 
-## Reaching West Middlesex from Youngstown
+## Reaching West Middlesex
 
-DISS Restoration is based out of Youngstown, Ohio, and West Middlesex sits just across the state line, an easy route down through Mercer County along the routes locals already use to cross between the two states for work and errands. That proximity means we're regularly working on both sides of the border and know the older bungalow and farmhouse-style homes that make up a lot of the borough's housing stock. We schedule upholstery jobs around your day, whether that's before a family gathering or after a long winter of stove heat has left every cushion smelling like the fireplace.
+DISS Restoration is based out of our Farrell, PA office, and we know West Middlesex well. We're regularly working on both sides of the border and know the older bungalow and farmhouse-style homes that make up a lot of the borough's housing stock. We schedule upholstery jobs around your day, whether that's before a family gathering or after a long winter of stove heat has left every cushion smelling like the fireplace.
 
 ## Local note
 

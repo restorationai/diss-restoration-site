@@ -37,7 +37,7 @@ Mold remediation follows any water event that went unnoticed for more than a day
 
 ## Coverage and how fast we can get there
 
-We run out of Youngstown, a short drive from Masury via Route 7 along the Shenango River corridor or I-80 and local roads through Hubbard Township. Because we're a 24/7 operation, a call placed at 2 a.m. gets answered at 2 a.m., not routed to voicemail until morning. We don't publish a fixed arrival window for Masury calls because travel time varies with weather and road conditions along that corridor, but dispatch starts the moment you call, and we coordinate with property managers handling multiple units in the area to prioritize active water or fire losses first.
+We run out of our Farrell, PA office. Because we're a 24/7 operation, a call placed at 2 a.m. gets answered at 2 a.m., not routed to voicemail until morning. We don't publish a fixed arrival window for Masury calls because travel time varies with weather and road conditions, but dispatch starts the moment you call, and we coordinate with property managers handling multiple units in the area to prioritize active water or fire losses first.
 
 ## Building stock, site conditions, and permits in Masury
 

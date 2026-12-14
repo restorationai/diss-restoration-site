@@ -41,9 +41,9 @@ Once the substrate is confirmed dry, the cleaning sequence moves from top to bot
 
 For specialty cleaning requests, post-fire odor neutralization in a renovated space, deep cleaning after a hoarding abatement, or cleaning following a biohazard event, the process is scoped individually based on what materials are present and what the end use of the space will be.
 
-## Reaching Niles from Youngstown
+## Reaching Niles
 
-DISS Restoration is based in Youngstown, and Niles is a straightforward run up US-422 or SR-82 depending on where the job site sits in the city. Because we operate 24/7, scheduling a post-construction final clean, or responding when a renovation uncovers something unexpected, like a hidden mold colony behind demo'd drywall, doesn't have to wait for a Monday morning callback. Call (724) 981-1441 and we can discuss scope and availability the same day.
+DISS Restoration is based at our Farrell, PA office. Because we operate 24/7, scheduling a post-construction final clean, or responding when a renovation uncovers something unexpected, like a hidden mold colony behind demo'd drywall, doesn't have to wait for a Monday morning callback. Call (724) 981-1441 and we can discuss scope and availability the same day.
 
 ## Local Note
 

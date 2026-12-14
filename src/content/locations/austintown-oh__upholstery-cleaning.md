@@ -30,9 +30,9 @@ A lot of Austintown Township's housing stock dates to the postwar decades, when 
 
 We start every job with a fabric and fiber assessment, because a microfiber sectional and a leather recliner need completely different approaches. For fabric upholstery, we pre-treat visible stains, apply a hot water extraction method calibrated to the fiber type, and use controlled steam that lifts embedded soil without oversaturating the padding underneath. Oversaturation is the main risk with older Austintown furniture, since original cushion foam can take much longer to dry than modern replacement foam, and trapped moisture is exactly what invites mildew odor to come back a week later. Leather upholstery gets a different track entirely: a pH-balanced cleaner, careful spot testing, and a conditioning step that restores flexibility without leaving a greasy residue. We test every method on a hidden section of the piece first, whether it's a couch, a wingback chair, or a leather sectional, before treating the visible surface.
 
-## Reaching Austintown from Youngstown
+## Reaching Austintown
 
-Our crews run out of Youngstown, so getting to homes throughout Austintown Township is a short trip, not a cross-county haul. That matters for scheduling flexibility since we're set up for 24/7 response across the service area, which means we can work around a homeowner's schedule rather than the other way around, including evening or weekend appointments for a household that only has one shared living room to work with during a multi-piece cleaning job.
+Our crews run out of our Farrell, PA office and serve homes throughout Austintown Township. That matters for scheduling flexibility since we're set up for 24/7 response across the service area, which means we can work around a homeowner's schedule rather than the other way around, including evening or weekend appointments for a household that only has one shared living room to work with during a multi-piece cleaning job.
 
 ## Local note
 

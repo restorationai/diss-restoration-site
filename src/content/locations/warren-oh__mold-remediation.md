@@ -36,9 +36,9 @@ Containment comes next. Negative air pressure barriers isolate the affected area
 
 When drying is complete, we conduct a clearance check before any reconstruction begins. If the job scope or your carrier requires independent post-remediation verification, we can coordinate with a third-party industrial hygienist for air sampling, the results go to you and your adjuster, not just our file.
 
-## Reaching Warren from Youngstown
+## Reaching Warren
 
-DISS Restoration is based in Youngstown, and Warren is a straightforward run up US-422 or SR-82 depending on where in the city the job is located. We're available around the clock, if you're calling at 2 a.m. because you've just found black mold behind a bathroom wall, someone answers. We'll schedule an assessment as quickly as possible and give you a realistic arrival window before we hang up, not a vague "we'll be there soon."
+DISS Restoration is based in Farrell, PA, and serves jobs throughout Warren. We're available around the clock, if you're calling at 2 a.m. because you've just found black mold behind a bathroom wall, someone answers. We'll schedule an assessment as quickly as possible and give you a realistic arrival window before we hang up, not a vague 'we'll be there soon.'
 
 ## Warren Insurance Coordination
 

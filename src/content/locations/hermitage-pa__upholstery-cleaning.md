@@ -30,7 +30,7 @@ Hermitage sits in a part of northwest Pennsylvania that gets real humidity swing
 
 We start every job with a fabric and fiber test, because a microfiber sectional and a wool-blend armchair don't respond the same way to heat or moisture, and getting that wrong is how shrinkage and water rings happen. From there we vacuum with an upholstery attachment to lift loose soil, pre-treat stains and traffic patterns, then use hot water extraction for most fabric pieces or a pH-balanced cleaner and conditioner for leather. Drying time in Hermitage runs a little longer during peak summer humidity, so we set fans and, when needed, a dehumidifier to keep dry times reasonable and prevent the mildew smell that can set in if a piece stays damp too long.
 
-## Reaching Hermitage from Youngstown
+## Reaching Hermitage
 
 We're based just across the state line in Youngstown, which keeps Hermitage and the rest of the Shenango Valley well within our regular service area. That short distance matters for scheduling flexibility, whether you're booking a single sofa cleaning or coordinating furniture cleaning across multiple units for a property manager. We work around your calendar rather than making you work around ours, and we're reachable around the clock if a spill or water intrusion turns into an upholstery emergency alongside a bigger cleanup job.
 

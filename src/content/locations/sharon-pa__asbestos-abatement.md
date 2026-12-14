@@ -30,9 +30,9 @@ Sharon grew up around the steel industry, and a huge share of its homes and comm
 
 We start with testing, not assumptions. A sample of suspect material goes to a lab before anyone touches drywall, flooring, or insulation, because visual inspection alone can't tell you whether a ceiling texture or tile adhesive is asbestos-containing. If the result comes back positive, we isolate the work area with poly sheeting and negative air pressure, use HEPA-filtered vacuums and wet methods to keep fibers from going airborne, and bag and label material for disposal per EPA and Pennsylvania DEP requirements. Our crew works under EPA Lead-Safe Certified and OSHA-trained protocols, which matters in Sharon specifically because so many of these jobs involve homes where lead paint and asbestos insulation show up in the same renovation. We don't skip steps to speed things up: containment and clearance are what keep a family from moving back into a house with fiber still in the air.
 
-## Reaching Sharon from Youngstown
+## Reaching Sharon
 
-Sharon sits close enough to our Youngstown base that we're a short drive up Route 60 or across the state line on Route 18 for most jobs in the city and the surrounding Mercer County townships. That proximity matters for abatement work because once containment goes up, you generally want the same crew finishing the clearance testing and teardown rather than waiting on a contractor who has to drive in from Pittsburgh or Erie. We schedule testing and abatement visits back to back where the project allows, so a homeowner isn't living with plastic sheeting over a kitchen or bathroom longer than necessary.
+We serve most jobs in Sharon and the surrounding Mercer County townships from our Farrell, PA office. That matters for abatement work because once containment goes up, you generally want the same crew finishing the clearance testing and teardown rather than waiting on a contractor who has to drive in from Pittsburgh or Erie. We schedule testing and abatement visits back to back where the project allows, so a homeowner isn't living with plastic sheeting over a kitchen or bathroom longer than necessary.
 
 ## Local note
 

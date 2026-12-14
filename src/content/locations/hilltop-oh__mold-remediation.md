@@ -30,7 +30,7 @@ Hilltop sits within the Mahoning Valley, where summer humidity lingers and winte
 
 We start by finding the moisture source, not just the mold, because remediation that skips this step is a guaranteed repeat visit. Our IICRC AMRT-trained technicians set up physical containment with negative air pressure before any demolition begins, so spores don't migrate into rooms that were clean when we arrived. Affected porous materials (drywall, insulation, sometimes subflooring) get removed and bagged for disposal rather than "cleaned," while structural wood and framing are treated with an EPA-registered antimicrobial and dried per the IICRC S500 standard. We run air scrubbers and dehumidifiers through the containment zone until moisture readings in the affected materials are back to a normal range for the season, not just a flat number pulled from a chart. Once the space is dry and visibly clean, we do a final walkthrough with the homeowner before any rebuild work starts.
 
-## Reaching Hilltop from Youngstown
+## Reaching Hilltop
 
 Our crews run calls into Hilltop regularly, and because we're based right in Youngstown, we're not routing a truck across the state to get to you. Mold calls tend to come in after a homeowner notices a smell they can't place or after a basement sump pump has been running overtime during spring thaw, and we treat those calls with the same urgency as an active leak, because by the time mold is visible, the moisture problem behind it has usually been going on for a while.
 

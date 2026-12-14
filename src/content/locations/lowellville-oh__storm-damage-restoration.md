@@ -30,7 +30,7 @@ Lowellville sits in a narrow river valley where the Mahoning River runs close to
 
 We start with emergency stabilization, tarping open roof sections and boarding broken windows or doors so wind-driven rain stops entering the structure. From there we document the damage thoroughly, photographing roof penetrations, siding, gutters, and any interior water intrusion before anything is moved or removed, since that record matters for your claim. If water has reached framing or subfloor, we run moisture mapping and dry the structure per the IICRC S500 standard rather than guessing at drying time. Tree and debris removal is coordinated separately from structural drying so each crew can work without waiting on the other, which keeps the overall timeline tighter on multi-trade losses.
 
-## Reaching Lowellville from Youngstown
+## Reaching Lowellville
 
 Our crews are based a short drive north in Youngstown, and we're familiar with Lowellville's layout, the narrow residential streets near the village center, and the properties that back right up to the river. That local knowledge matters when a storm has brought trees down across access roads, since we can often plan an alternate route into a property rather than losing time at a blocked street. We coordinate directly with homeowners on timing so equipment and trucks aren't sitting in a driveway any longer than necessary.
 

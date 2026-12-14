@@ -34,9 +34,9 @@ Cleaning methods are matched to the material. Upholstered furniture and area rug
 
 Our team holds IICRC FSRT (Fire and Smoke) and IICRC WRT (Water) certifications, which means the cleaning protocols we apply to your belongings follow the same industry standards that govern structural restoration, not improvised guesswork.
 
-## Reaching Warren from Youngstown
+## Reaching Warren
 
-DISS Restoration is based in Youngstown, and Warren is a straightforward run up US-422 or SR-82 depending on where in the city you're located. We operate 24/7, so a call at 2 a.m. after a pipe lets go in the middle of a January cold snap reaches a live person who can dispatch. The pack-out crew brings the same inventory system regardless of when they arrive, documentation doesn't get shortchanged on overnight calls.
+DISS Restoration is based in Farrell, PA, and serves Warren. We operate 24/7, so a call at 2 a.m. after a pipe lets go in the middle of a January cold snap reaches a live person who can dispatch. The pack-out crew brings the same inventory system regardless of when they arrive, documentation doesn't get shortchanged on overnight calls.
 
 ## Warren Insurance Coordination
 

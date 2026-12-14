@@ -36,9 +36,9 @@ For stain removal, the sequence matters: protein-based stains (pet, food) requir
 
 Commercial carpet cleaning in Struthers, in office suites, retail spaces, or multi-unit properties, follows the same technical logic but is scheduled to minimize disruption, with section-by-section drying that keeps portions of the space usable throughout the process.
 
-## Reaching Struthers from Youngstown
+## Reaching Struthers
 
-DISS Restoration is based in Youngstown, and Struthers is a direct, short run south, typically via South Avenue or Mahoning Avenue depending on the address. The close proximity means scheduling is straightforward, and for urgent situations the drive is brief enough that a crew can be on-site quickly. Because we operate 24/7, a call at any hour gets a live response, not a voicemail.
+DISS Restoration is based in Farrell, PA, and serves Struthers. Because we operate 24/7, a call at any hour gets a live response, not a voicemail.
 
 ## Local Note
 

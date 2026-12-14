@@ -19,7 +19,7 @@ state: "PA"
 primary: false
 rendered: true
 ---
-DISS Restoration handles water damage, fire and smoke recovery, storm response, and mold remediation for homeowners and property managers across Sharon, PA. Crews based out of our Youngstown headquarters work directly with Mercer County homeowners and local insurance adjusters to document losses, stabilize the structure, and get drying or rebuild work moving without the back-and-forth that usually slows a claim down.
+DISS Restoration handles water damage, fire and smoke recovery, storm response, and mold remediation for homeowners and property managers across Sharon, PA. Crews based out of our Farrell, PA office work directly with Mercer County homeowners and local insurance adjusters to document losses, stabilize the structure, and get drying or rebuild work moving without the back-and-forth that usually slows a claim down.
 
 ## Restoration emergencies common in Sharon
 
@@ -37,7 +37,7 @@ Mold remediation in Sharon is usually the second call, after a basement leak or 
 
 ## Coverage and how fast we can get there
 
-Sharon is roughly 15 miles northwest of our Youngstown base, a straight run along I-80 and US-62 that keeps drive time short even with local traffic. Because our hours are 24/7, a call that comes in overnight still gets a crew moving the same way a midday call would. We cover Sharon proper along with the surrounding Mercer County communities, and we coordinate scheduling around river-adjacent streets and older multi-family blocks where access and parking can be tighter than a typical suburban lot.
+Because our hours are 24/7, a call that comes in overnight still gets a crew moving the same way a midday call would. We cover Sharon proper along with the surrounding Mercer County communities, and we coordinate scheduling around river-adjacent streets and older multi-family blocks where access and parking can be tighter than a typical suburban lot.
 
 ## Building stock, site conditions, and permits in Sharon
 

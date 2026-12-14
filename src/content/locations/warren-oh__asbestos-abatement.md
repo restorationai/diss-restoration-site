@@ -36,9 +36,9 @@ Once testing confirms the presence of regulated asbestos-containing material, th
 
 After abatement, air clearance testing confirms fiber levels have returned to acceptable thresholds before containment is removed. That final clearance is not optional, it's the step that protects both the occupants and any contractors coming in behind us.
 
-## Reaching Warren from Youngstown
+## Reaching Warren
 
-DISS Restoration is based in Youngstown, and Warren is a straightforward run up US-422, a route the crew travels regularly for work throughout Trumbull County. Because the team operates 24/7, an after-hours discovery, say, a contractor opening a wall and encountering suspect pipe insulation, doesn't have to wait until Monday morning. A call to (724) 981-1441 connects you directly regardless of when the situation surfaces.
+DISS Restoration is based in Farrell, PA, and the crew travels regularly for work throughout Trumbull County. Because the team operates 24/7, an after-hours discovery, say, a contractor opening a wall and encountering suspect pipe insulation, doesn't have to wait until Monday morning. A call to (724) 981-1441 connects you directly regardless of when the situation surfaces.
 
 ## Warren Insurance Coordination for Asbestos Work
 

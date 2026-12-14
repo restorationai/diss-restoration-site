@@ -40,9 +40,9 @@ Popcorn ceiling texture applied before 1978 is one of the most frequently encoun
 
 Other materials that routinely test positive in Mahoning County homes of this era include: roofing shingles and felt underlayment, exterior siding (particularly the flat or corrugated cement-board type), boiler and hot water pipe insulation, and the mastic adhesive beneath resilient floor tiles. A thorough inspection samples each suspect material category rather than stopping at the first positive result, because multiple materials in the same home often contain asbestos independently of one another.
 
-## Reaching Austintown from Youngstown
+## Reaching Austintown
 
-DISS Restoration is based in Youngstown, and Austintown sits directly to the west, a straightforward run out Mahoning Avenue or US-422 depending on where in the township the property is located. Because asbestos abatement is a scheduled, permit-driven process rather than an emergency response, the relevant question isn't how fast we can arrive, it's how quickly we can get an inspection scheduled and a project plan in front of you. We're available around the clock to take your call at (724) 981-1441, and we can typically arrange an initial site visit within a short window of your first contact.
+DISS Restoration is based at our Farrell, PA office. Because asbestos abatement is a scheduled, permit-driven process rather than an emergency response, the relevant question isn't how fast we can arrive, it's how quickly we can get an inspection scheduled and a project plan in front of you. We're available around the clock to take your call at (724) 981-1441, and we can typically arrange an initial site visit within a short window of your first contact.
 
 ## Local Note
 

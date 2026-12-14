@@ -37,9 +37,9 @@ We start every job with a fabric and fiber identification step, because a synthe
 
 Most fabric pieces are dry to the touch within a few hours, though full fiber drying can take longer depending on how humid the day is when we're on site.
 
-## Reaching Niles from Youngstown
+## Reaching Niles
 
-Our crews run out of Youngstown, a short drive up OH-46 or via I-80 into Niles, which keeps scheduling straightforward for both residential jobs and the commercial accounts we see in the area, including waiting rooms, offices, and furnished rental units. Because we're already familiar with the housing patterns along this stretch of the Mahoning Valley, we don't need to guess at what we'll find when we arrive.
+Our crews run out of our Farrell, PA office, which keeps scheduling straightforward for both residential jobs and the commercial accounts we see in the area, including waiting rooms, offices, and furnished rental units. Because we're already familiar with the housing patterns along this stretch of the Mahoning Valley, we don't need to guess at what we'll find when we arrive.
 
 ## Equipment & Methods We Use for Upholstery
 
@@ -49,4 +49,4 @@ We carry separate equipment for fabric and leather rather than running one machi
 
 A detail that matters in Niles specifically: many of the older homes near the river flats were built without central air, and window units or portable dehumidifiers are common instead. That inconsistent humidity control means upholstery in these homes often needs a slightly longer drying window after cleaning than furniture in a fully air-conditioned newer build across town, so we plan air mover placement accordingly rather than assuming a standard dry time.
 
-If a sofa, sectional, or leather chair in your Niles home is holding onto odor, moisture, or ground-in soil that regular vacuuming isn't touching, call DISS Restoration at (724) 981-1441 to get it scheduled. We serve the Niles area out of our Youngstown base and treat upholstery cleaning as its own specialty, not an afterthought tacked onto a carpet job.
+If a sofa, sectional, or leather chair in your Niles home is holding onto odor, moisture, or ground-in soil that regular vacuuming isn't touching, call DISS Restoration at (724) 981-1441 to get it scheduled. We serve the Niles area out of our Farrell, PA office and treat upholstery cleaning as its own specialty, not an afterthought tacked onto a carpet job.

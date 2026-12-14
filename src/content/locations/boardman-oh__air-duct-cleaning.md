@@ -36,9 +36,9 @@ For homes with existing moisture concerns, common in Boardman's older split-leve
 
 DISS Restoration is an IICRC Certified Firm, which means our process follows documented industry standards rather than a proprietary method we invented. That matters when you're filing a claim or when an HVAC contractor wants to see what was done before they service your equipment.
 
-## Reaching Boardman from Youngstown
+## Reaching Boardman
 
-Our team operates out of Youngstown, and Boardman is a straightforward run south on US-422 or Market Street depending on traffic. We're available 24/7, so scheduling isn't limited to business hours, if you're noticing a burning smell from your vents at 10 PM, that's a reason to call now rather than wait. For dryer vent issues that represent a fire risk, we treat those calls with the same urgency as any other emergency service.
+Our team operates out of our Farrell, PA office. We're available 24/7, so scheduling isn't limited to business hours, if you're noticing a burning smell from your vents at 10 PM, that's a reason to call now rather than wait. For dryer vent issues that represent a fire risk, we treat those calls with the same urgency as any other emergency service.
 
 ## Local Note
 

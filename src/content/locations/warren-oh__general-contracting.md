@@ -39,9 +39,9 @@ For pure remodels and renovations, the process runs:
 3. **Permitted work and inspections**, all work requiring a permit is pulled and inspected through the appropriate municipal channels. In Trumbull County, that process has its own rhythm and timeline; we build that into the schedule rather than treating it as a surprise.
 4. **Finish and punch-list**, trim, fixtures, flooring, and final details are completed before the job is closed out, not handed off to a homeowner with a list of "to-dos."
 
-## Reaching Warren from Youngstown
+## Reaching Warren
 
-DISS Restoration is headquartered in Youngstown, roughly 15 miles southwest of Warren via US-422. That corridor runs directly into the heart of Trumbull County, putting the crew in a practical position to reach Warren neighborhoods without the long staging delays that affect contractors based farther out. Because the company operates 24/7, a call about storm damage that transitions into a reconstruction conversation doesn't have to wait until Monday morning to get moving.
+DISS Restoration is headquartered in Farrell, PA. Because the company operates 24/7, a call about storm damage that transitions into a reconstruction conversation doesn't have to wait until Monday morning to get moving.
 
 ## Warren Insurance and Post-Damage Rebuild Coordination
 

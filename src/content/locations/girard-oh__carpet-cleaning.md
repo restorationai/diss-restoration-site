@@ -40,9 +40,9 @@ Extraction uses truck-mounted equipment capable of pulling significantly more wa
 
 For commercial carpet cleaning in Girard's office and retail spaces, we schedule around business hours and can section off areas to keep operations running during the process.
 
-## Reaching Girard from Youngstown
+## Reaching Girard
 
-DISS Restoration is based in Youngstown, and Girard is a straightforward run east, typically via Route 422 or Youngstown-Girard Road depending on traffic. The proximity means scheduling is flexible and response is prompt for both residential appointments and urgent commercial calls. We're available around the clock, so a water-damaged carpet situation or a post-event cleanup doesn't have to wait for a Monday morning opening.
+DISS Restoration works out of our Farrell, PA office and serves Girard for both residential appointments and urgent commercial calls. We're available around the clock, so a water-damaged carpet situation or a post-event cleanup doesn't have to wait for a Monday morning opening.
 
 ## Equipment & Methods We Use for Carpet
 

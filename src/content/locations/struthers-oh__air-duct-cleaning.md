@@ -30,9 +30,9 @@ Much of Struthers's residential housing stock was built between the 1940s and 19
 
 The job starts with a camera inspection of the main supply and return trunks so we can see exactly what's inside before any equipment runs. That step matters in Struthers's older homes because we occasionally find deteriorated duct liner, disconnected flex runs in attic spaces, or nesting debris from pests, conditions that change how the cleaning is approached. Once the system is mapped, we use truck-mounted negative-air equipment to place the entire duct system under negative pressure, then work branch by branch with rotary brush agitation to break loose compacted debris and drive it toward the collection point rather than into the living space. Supply registers, return grilles, and the air handler cabinet are cleaned as part of the same visit. For homes where microbial growth is visible or suspected, common after a basement flood or a long period with a humidifier running unchecked, we apply an EPA-registered sanitizing agent to interior duct surfaces. Dryer vent cleaning is available as an add-on and is worth scheduling at the same time, since lint-clogged dryer vents are a genuine fire risk that most homeowners in the area underestimate.
 
-## Reaching Struthers from Youngstown
+## Reaching Struthers
 
-DISS Restoration is based in Youngstown, and Struthers is a straightforward run south on South Avenue or Mahoning Avenue, routes the crew travels regularly for jobs throughout the southern Mahoning Valley. Because the company operates 24/7, scheduling isn't limited to weekday business windows, which matters when a homeowner discovers a problem on a weekend or needs to coordinate around a tenant's schedule. Call (724) 981-1441 to get on the schedule.
+DISS Restoration is based in Farrell, PA, and the crew travels regularly for jobs throughout the southern Mahoning Valley, including Struthers. Because the company operates 24/7, scheduling isn't limited to weekday business windows, which matters when a homeowner discovers a problem on a weekend or needs to coordinate around a tenant's schedule. Call (724) 981-1441 to get on the schedule.
 
 ## Equipment and Methods for Residential Duct Cleaning
 

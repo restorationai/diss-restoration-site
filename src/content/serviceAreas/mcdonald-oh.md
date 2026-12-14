@@ -35,7 +35,7 @@ Storm damage response covers wind-driven roof damage, downed tree limbs, and the
 
 ## Coverage and how fast we can get there
 
-We're based in Youngstown, a short drive from McDonald via State Route 46 and the surrounding county roads that connect the village to the rest of Trumbull County. Because we're headquartered so close by, McDonald is well within our regular service radius, not an outlying stop we squeeze in. We answer calls 24/7 and schedule dispatch as soon as we have the details of your loss, whether that's a residential basement flood or a commercial property needing board-up after a storm.
+We're based at our Farrell, PA office, and McDonald is well within our regular service radius, not an outlying stop we squeeze in. We answer calls 24/7 and schedule dispatch as soon as we have the details of your loss, whether that's a residential basement flood or a commercial property needing board-up after a storm.
 
 ## Building stock, site conditions, and permits in McDonald
 

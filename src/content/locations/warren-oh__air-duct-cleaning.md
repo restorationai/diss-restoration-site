@@ -40,9 +40,9 @@ When sanitization is warranted, after a moisture event, visible mold growth in t
 
 Dryer vent cleaning follows the same inspection-first approach. Technicians run a brush through the full length of the vent, clear any lint accumulation at the elbow transitions, and confirm the exterior termination cap is functioning and unobstructed.
 
-## Reaching Warren from Youngstown
+## Reaching Warren
 
-DISS Restoration is based in Youngstown, and Warren is a regular part of the service area, the drive up Route 422 or via the Mahoning Avenue corridor puts a crew in Warren without significant delay. Because the team operates 24/7, scheduling is not limited to business hours; if a concern comes up on a weekend or after an evening inspection, a call to (724) 981-1441 reaches a live person.
+DISS Restoration operates from its Farrell, PA office, and Warren is a regular part of the service area. Because the team operates 24/7, scheduling is not limited to business hours; if a concern comes up on a weekend or after an evening inspection, a call to (724) 981-1441 reaches a live person.
 
 ## Local Note
 

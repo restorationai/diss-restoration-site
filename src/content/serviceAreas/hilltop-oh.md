@@ -19,7 +19,7 @@ state: "OH"
 primary: false
 rendered: true
 ---
-DISS Restoration handles water damage, fire and smoke damage, mold remediation, storm damage, and biohazard cleanup for homes and businesses in Hilltop, OH. Our crews document the loss for insurance, remove or dry out affected materials, and rebuild what's damaged, all from a Youngstown base that keeps us close enough to respond the same day the call comes in. We answer 24/7, which matters most when a pipe lets go overnight or a storm knocks out power to a sump pump.
+DISS Restoration handles water damage, fire and smoke damage, mold remediation, storm damage, and biohazard cleanup for homes and businesses in Hilltop, OH. Our crews document the loss for insurance, remove or dry out affected materials, and rebuild what's damaged, all from our Farrell, PA office. We answer 24/7, which matters most when a pipe lets go overnight or a storm knocks out power to a sump pump.
 
 ## Restoration emergencies common in Hilltop
 

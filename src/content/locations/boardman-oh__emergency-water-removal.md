@@ -20,7 +20,7 @@ state: "OH"
 service_display: "Emergency Water Removal & Cleanup"
 rendered: true
 ---
-Boardman sits in the Mahoning Valley where freeze-thaw cycles hit hard every winter, and when a pipe lets go or a sump pump fails during a January thaw, water moves fast through the crawl spaces and finished basements that are common in this township's residential stock. DISS Restoration responds to emergency water removal and cleanup calls in Boardman around the clock, dispatching from Youngstown with IICRC-certified technicians who carry extraction and structural drying equipment on every truck.
+Boardman sits in the Mahoning Valley where freeze-thaw cycles hit hard every winter, and when a pipe lets go or a sump pump fails during a January thaw, water moves fast through the crawl spaces and finished basements that are common in this township's residential stock. DISS Restoration responds to emergency water removal and cleanup calls in Boardman around the clock, dispatching from our Farrell, PA office with IICRC-certified technicians who carry extraction and structural drying equipment on every truck.
 
 ## Why Boardman Properties See Water Damage Issues
 
@@ -36,9 +36,9 @@ Once extraction is complete, the drying phase begins. Structural drying in Board
 
 Documentation runs parallel to every step: photos, moisture logs, and equipment placement records that your insurance adjuster will need to process the claim.
 
-## Reaching Boardman from Youngstown
+## Reaching Boardman
 
-DISS Restoration is based in Youngstown, and Boardman is a direct run south on US-224 or Mahoning Avenue, routes the crew travels regularly. Because the township borders Youngstown directly, response to Boardman addresses is among the fastest in the service area. DISS operates 24 hours a day, seven days a week, so a call at 2 a.m. after a water heater failure reaches a live dispatcher, not a voicemail.
+DISS Restoration is based in Farrell, PA, and serves Boardman addresses regularly. DISS operates 24 hours a day, seven days a week, so a call at 2 a.m. after a water heater failure reaches a live dispatcher, not a voicemail.
 
 ## Insurance Coordination for Boardman Water Claims
 

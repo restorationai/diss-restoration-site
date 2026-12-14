@@ -36,9 +36,9 @@ From there, the process moves through permitting, demolition, rough-in trades co
 
 For post-damage rebuilds, homes that need reconstruction after water, fire, or mold remediation, the process integrates directly with the restoration side of the work. Because DISS Restoration handles both remediation and rebuild, there is no handoff gap where scope gets lost between two separate contractors. The rebuild scope is built from the same documentation that drove the remediation, which matters when an insurance carrier is reviewing the claim.
 
-## Reaching Hubbard from Youngstown
+## Reaching Hubbard
 
-DISS Restoration is based in Youngstown, and Hubbard is a short, direct run east, a straightforward trip that keeps response times tight. The team is available 24/7, which matters when a post-storm assessment or an emergency board-up is the first step before a larger rebuild can begin. For renovation and remodel projects, that proximity means site visits, material deliveries, and crew scheduling all work without the logistical drag of a contractor based an hour or more away.
+DISS Restoration operates from its Farrell, PA office and serves Hubbard. The team is available 24/7, which matters when a post-storm assessment or an emergency board-up is the first step before a larger rebuild can begin. For renovation and remodel projects, that availability helps keep site visits, material deliveries, and crew scheduling on track.
 
 ## Local Note
 

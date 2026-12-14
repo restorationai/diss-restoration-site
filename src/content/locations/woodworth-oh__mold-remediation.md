@@ -30,9 +30,9 @@ Much of the housing stock in this part of Ohio was built with block or poured-co
 
 We start with a moisture map, using meters to find where water is actually traveling, since mold on a ceiling can be fed by a leak several feet away. Once we've confirmed the scope, we isolate the work area with physical containment and negative air pressure so spores don't migrate into the rest of the home while material is removed. Affected drywall, insulation, or subflooring gets cut back to sound material, surfaces are treated per IICRC S520 guidance, and air scrubbers with HEPA filtration run until particle counts come down. For older Ohio homes with plaster or full masonry basements, we adjust dry times because those materials release moisture slower than drywall, even after the surface looks dry. Our AMRT-trained technicians document every step with photos for your records and for your insurance carrier if the claim involves a covered water loss that led to the mold.
 
-## Reaching Woodworth from Youngstown
+## Reaching Woodworth
 
-Woodworth sits within a reasonable drive of our Youngstown base, and because we run 24/7, you're not stuck waiting until Monday to get a technician scheduled, whether the concern is a fresh leak or mold that's been building for weeks. We coordinate arrival windows around your schedule and, for occupied homes, plan containment setup so you can still use unaffected rooms while the work area stays sealed off.
+Because we run 24/7, you're not stuck waiting until Monday to get a technician scheduled in Woodworth, whether the concern is a fresh leak or mold that's been building for weeks. We coordinate arrival windows around your schedule and, for occupied homes, plan containment setup so you can still use unaffected rooms while the work area stays sealed off.
 
 ## Local note
 

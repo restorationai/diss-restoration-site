@@ -19,7 +19,7 @@ state: "OH"
 primary: false
 rendered: true
 ---
-When a pipe bursts at 2 a.m. or a basement fills during a spring storm, Austintown property owners need a restoration crew that knows the area and can move quickly. DISS Restoration operates out of Youngstown and responds around the clock to water damage, fire and smoke damage, mold, and biohazard emergencies across Austintown and the surrounding Mahoning County communities. Every call goes to a live person, and we handle direct insurance billing so the paperwork doesn't land on you during an already stressful situation.
+When a pipe bursts at 2 a.m. or a basement fills during a spring storm, Austintown property owners need a restoration crew that knows the area and can move quickly. DISS Restoration operates out of our Farrell, PA office and responds around the clock to water damage, fire and smoke damage, mold, and biohazard emergencies across Austintown and the surrounding Mahoning County communities. Every call goes to a live person, and we handle direct insurance billing so the paperwork doesn't land on you during an already stressful situation.
 
 ## Restoration emergencies common in Austintown
 
@@ -53,7 +53,7 @@ Once drying and remediation are complete, the structure still needs to be put ba
 
 ## Coverage and how fast we can get there
 
-DISS Restoration's Youngstown headquarters puts Austintown within a short drive via Mahoning Avenue or US-224, two of the main corridors connecting the city to the township. The distance is minimal, Austintown borders Youngstown's west side, and we dispatch around the clock, every day of the year. Whether the call comes from the western stretches of the township near Canfield Road or from neighborhoods closer to the Boardman line, we're not crossing a county or navigating a long rural stretch to reach you.
+DISS Restoration serves Austintown from our Farrell, PA office, and we dispatch around the clock, every day of the year, whether the call comes from the western stretches of the township near Canfield Road or from neighborhoods closer to the Boardman line.
 
 ## Building stock, site conditions, and permits in Austintown
 

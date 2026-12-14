@@ -30,7 +30,7 @@ Boardman grew fast in the 1950s and 60s, and a lot of that housing stock is stil
 
 We start with a fiber and dye test on an inconspicuous panel, because a fabric blend that looks like cotton canvas can react very differently to hot water extraction than it does to a low-moisture method. For most fabric sofas and sectionals, we use hot water extraction with a pH-balanced pre-conditioner to break down oils and ground-in soil before rinsing and extracting. Leather gets a different approach entirely: a pH-neutral cleaner, gentle agitation, and a conditioning step to keep the hide from drying and cracking, which matters more here than in drier climates because Ohio's humidity swings stress leather's finish over a full year. Given how slow air-dries in a humid Boardman summer, we run air movers on fabric pieces after extraction so cushions and frames dry fully instead of trapping moisture that invites mildew.
 
-## Reaching Boardman from Youngstown
+## Reaching Boardman
 
 Boardman sits just south of Youngstown along the Route 224 corridor, which keeps travel time short whether you're near the township's commercial strip or tucked into one of the residential streets off South Avenue. We schedule upholstery appointments the same way we handle water and fire calls: promptly, with a technician who already knows the area rather than one navigating it for the first time.
 

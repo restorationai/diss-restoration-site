@@ -19,7 +19,7 @@ state: "PA"
 primary: false
 rendered: true
 ---
-DISS Restoration handles water damage, fire damage, mold remediation, and biohazard cleanup for homeowners and property managers in Wheatland, PA, a small Mercer County borough along the Shenango River just across the state line from our Youngstown base. We document losses the way insurance carriers expect, work from drying and sanitation standards set by the IICRC, and coordinate scope and billing so property owners aren't stuck managing two processes at once.
+DISS Restoration handles water damage, fire damage, mold remediation, and biohazard cleanup for homeowners and property managers in Wheatland, PA, a small Mercer County borough along the Shenango River. We document losses the way insurance carriers expect, work from drying and sanitation standards set by the IICRC, and coordinate scope and billing so property owners aren't stuck managing two processes at once.
 
 ## Restoration emergencies common in Wheatland
 
@@ -37,7 +37,7 @@ Biohazard and trauma cleanup, along with storm and board-up response, round out 
 
 ## Coverage and how fast we can get there
 
-Wheatland sits a short drive from our Youngstown, OH headquarters, crossing the state line via the local highway network that links Mercer County to the Mahoning Valley. That proximity keeps travel time low on calls into Wheatland and the surrounding Shenango River communities. We answer 24/7, so a call placed at any hour starts the scheduling and dispatch process immediately rather than waiting for the next business day.
+Our Farrell, PA office serves Wheatland and the surrounding Shenango River communities. We answer 24/7, so a call placed at any hour starts the scheduling and dispatch process immediately rather than waiting for the next business day.
 
 ## Building stock, site conditions, and permits in Wheatland
 

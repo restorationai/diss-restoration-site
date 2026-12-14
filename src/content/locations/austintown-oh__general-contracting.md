@@ -41,9 +41,9 @@ From there the process moves through a clear sequence:
 
 For post-damage rebuilds, after a water loss, fire, or mold remediation, we coordinate directly with your insurance carrier, providing the documentation and line-item estimates adjusters need to process the claim.
 
-## Reaching Austintown from Youngstown
+## Reaching Austintown
 
-DISS Restoration is based in Youngstown, and Austintown sits directly to the west along the US-422 corridor, making it one of the most accessible communities we serve. The drive is straightforward in either direction, and because we operate 24/7, scheduling around your availability, not ours, is the standard approach. For post-damage work that can't wait, that accessibility matters.
+DISS Restoration is based in Farrell, PA, and Austintown is one of the communities we serve. Because we operate 24/7, scheduling around your availability, not ours, is the standard approach. For post-damage work that can't wait, that availability matters.
 
 ## Working with Insurance on Post-Damage Rebuilds in Austintown
 

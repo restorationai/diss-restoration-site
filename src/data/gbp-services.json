@@ -7,7 +7,8 @@
     "Lead Abatement"
   ],
   "basement-flooding-cleanup": [
-    "Basement Flood Cleanup"
+    "Basement Flood Cleanup",
+    "Flooded Basement Cleanup"
   ],
   "biohazard-cleanup": [
     "Biohazard & Trauma Cleanup",
@@ -27,6 +28,7 @@
   ],
   "emergency-water-removal": [
     "24/7 Emergency Water Cleanup",
+    "Flood Water Removal",
     "Standing Water Removal",
     "Water Extraction"
   ],
@@ -39,6 +41,7 @@
     "Fire, Smoke, and Soot Damage"
   ],
   "flood-damage-restoration": [
+    "24/7 Flood Restoration",
     "Flooding Damage"
   ],
   "general-contracting": [

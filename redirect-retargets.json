@@ -149,12 +149,6 @@
   "why": "dead-target heal (backfill)",
   "at": "2026-10-03"
  },
- "/service-areas/sharon-pa/carpet-upholstery-cleaning": {
-  "planned": "/service-areas/sharon-pa/carpet-cleaning/",
-  "now": "/service-areas/sharon-pa/water-damage-restoration/",
-  "why": "dead-target heal (backfill)",
-  "at": "2026-10-03"
- },
  "/service-areas/sharon-pa/contents-restoration-storage": {
   "planned": "/service-areas/sharon-pa/contents-restoration/",
   "now": "/service-areas/sharon-pa/water-damage-restoration/",

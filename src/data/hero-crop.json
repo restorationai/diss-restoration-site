@@ -1,0 +1,23 @@
+{
+  "src": "/images/hero-bg.webp",
+  "phone": "/images/hero-bg-phone.webp",
+  "v": "20261221",
+  "hero_sha": "5590b3b8efcb463ed0b5710c9916230fe69552e55c7d39a09497b1974d22790d",
+  "subject": "three branded DISS Restoration vans",
+  "box": [
+    0.0574,
+    0.475,
+    0.9426,
+    0.785
+  ],
+  "fits": true,
+  "whole": true,
+  "aspect": 1.35,
+  "rect": [
+    333,
+    0,
+    1369,
+    768
+  ],
+  "keep_top": 0.8
+}

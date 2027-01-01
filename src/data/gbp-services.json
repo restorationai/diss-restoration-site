@@ -1,6 +1,7 @@
 {
   "air-duct-cleaning": [
-    "Air Duct & HVAC Cleaning"
+    "Air Duct & HVAC Cleaning",
+    "HEPA Vacuuming"
   ],
   "asbestos-abatement": [
     "Asbestos & Lead Abatement",
@@ -24,7 +25,11 @@
   "emergency-board-up-tarping": [
     "Board Up Residential",
     "Boarding Up and Tarping",
-    "Emergency Tarping"
+    "Door Board Up",
+    "Emergency Roof Tarp",
+    "Emergency Roof Tarping",
+    "Emergency Tarping",
+    "Window Board Up"
   ],
   "emergency-water-removal": [
     "24/7 Emergency Water Cleanup",
@@ -93,6 +98,9 @@
     "Storm & Wind Damage Restoration",
     "Wind Damage Repair",
     "Wind Damage Restoration"
+  ],
+  "trauma-scene-cleanup": [
+    "Crime Scene Cleanup"
   ],
   "water-damage-restoration": [
     "Carpet Water Damage",

@@ -26,7 +26,7 @@ If you're renovating an older home in Niles, Ohio, or anywhere in the Mahoning a
 
 ## What Is Lead Abatement, Exactly?
 
-Lead abatement is any activity designed to permanently eliminate lead-based paint hazards, not just contain them temporarily. That distinguishes it from routine "lead-safe work practices," which manage dust during a renovation but leave the lead paint in place.
+[Lead abatement](/services/lead-paint-abatement/) is any activity designed to permanently eliminate lead-based paint hazards, not just contain them temporarily. That distinguishes it from routine "lead-safe work practices," which manage dust during a renovation but leave the lead paint in place.
 
 The three recognized abatement methods are removal (stripping paint down to bare substrate), encapsulation (sealing the surface with a specialized coating rated for lead paint), and enclosure (covering the surface permanently with a new material like drywall). The [EPA's lead program](https://www.epa.gov/lead) defines abatement specifically as work intended to be permanent, which is why it requires a certified Lead Abatement Firm and a certified Lead Abatement Supervisor on site, a higher bar than the EPA's Renovation, Repair, and Painting (RRP) Rule that applies to ordinary remodeling.
 
